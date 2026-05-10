@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Value List</title>
+
+<style>
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#222;
+    border-radius:15px;
+    padding:15px;
+    transition:.2s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:contain;
+}
+
+.name{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.godly{
+    color:red;
+}
+
+.exclusive{
+    color:violet;
+}
+
+.great{
+    color:cyan;
+}
+
+.good{
+    color:lime;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Custom Sword Values</h1>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+
+<div class="name">Cupid's Arrow</div>
+
+<p class="godly">Godly</p>
+
+<p>Value: 200+</p>
+
+<p class="great">Demand: Great</p>
+
+<p>Copies: 64</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+
+<div class="name">Soul Reaper</div>
+
+<p class="exclusive">Exclusive</p>
+
+<p>Value: 24</p>
+
+<p class="great">Demand: Magnificent</p>
+
+<p>Copies: 643</p>
+</div>
+
+</div>
+
+</body>
+</html>
